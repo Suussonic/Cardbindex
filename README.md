@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="./ASSET/CARDBINDEX%20V4.png" alt="Logo CardBinDex" width="200">
+</p>
+
 # CardBinDex
 
-> 🎓 **Projet réalisé dans le cadre d'un TP de cours.** 
+> 🎓 **Projet réalisé dans le cadre d'un TP de cours.**
 
 CardBinDex est une application web de gestion de collection de cartes Pokémon (TCG). Elle permet de parcourir les extensions, de rechercher des cartes et de composer son propre classeur virtuel. Une extension de navigateur permet aussi de rechercher des cartes rapidement.
 
